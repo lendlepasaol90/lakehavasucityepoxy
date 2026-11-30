@@ -17,6 +17,16 @@ export default {
 They are also a lot more customizable than people think. Chip size, color blend and how densely the chips are spread all change the look, from bold and textured to subtle and refined. This page walks through how flake floors are built and how to choose one you will love.`,
   blocks: [
     {
+      kind: 'compare',
+      id: 'before-after',
+      heading: "Before and after: bare slab versus full-broadcast flake",
+      toc: 'Before and after',
+      before: 'baRanchBefore',
+      after: 'baRanchAfter',
+      body: "The quickest way to understand flake is to see it next to plain concrete. Drag the handle across the image, or use your arrow keys. On one side is a pale, marked-up slab. On the other is a charcoal-gray flake blend locked under a glossy topcoat, with chips covering the base completely so dust, tire marks and small repairs blend into the pattern.",
+      note: "Shown as a computer-generated preview to illustrate the finish. It is not a photograph of work we have completed.",
+    },
+    {
       kind: 'prose',
       heading: 'Why flake and sand get along',
       toc: 'Why flake works here',

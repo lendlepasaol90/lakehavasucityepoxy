@@ -17,6 +17,16 @@ export default {
 The right coating makes a big difference. Light colors and real texture keep the surface more comfortable and safer, UV-stable materials keep it looking fresh, and proper preparation keeps it bonded. The wrong coating, such as a glossy garage system placed outdoors, can be slippery, hot and short-lived. Here is how we approach outdoor surfaces in Havasu.`,
   blocks: [
     {
+      kind: 'compare',
+      id: 'before-after',
+      heading: "Before and after: exterior concrete with a flake coating",
+      toc: 'Before and after',
+      before: 'baLawnBefore',
+      after: 'baLawnAfter',
+      body: "Outdoor slabs fade and stain quickly under the Havasu sun. Slide the handle, or use your arrow keys, to compare bare concrete with a gray flake coating finished in a UV-stable clear coat. The coated side shows what the system adds: uniform color, a sealed surface that hoses off, and a light texture underfoot.",
+      note: "This is a digital rendering shown for illustration, not a photo of a finished project. Driveways take tires, oil and all-day sun, so we look at each one in person before recommending a coating.",
+    },
+    {
       kind: 'split',
       heading: 'Keeping bare feet happier',
       toc: 'Heat underfoot',

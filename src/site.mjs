@@ -52,6 +52,10 @@ export const site = {
 
 // Licensed Envato Elements photography, self-hosted as WebP in src/assets/img (key-<width>.webp).
 export const images = {
+  baRanchBefore: { file: 'baRanchBefore', w: 1600, h: 863, widths: [480, 800, 1200, 1600], alt: "Marked-up bare concrete driveway in front of a single-story home with a two-car garage" },
+  baRanchAfter: { file: 'baRanchAfter', w: 1600, h: 863, widths: [480, 800, 1200, 1600], alt: "Rendering of the same driveway covered in a charcoal-gray flake blend under a glossy topcoat" },
+  baLawnBefore: { file: 'baLawnBefore', w: 1600, h: 859, widths: [480, 800, 1200, 1600], alt: "Pale, bare concrete driveway leading up to a white garage door" },
+  baLawnAfter: { file: 'baLawnAfter', w: 1600, h: 859, widths: [480, 800, 1200, 1600], alt: "Rendering of the same driveway with a gray flake coating and UV-stable clear coat" },
   lakeBoat: { file: 'lakeBoat', group: 'scene', w: 1600, h: 1199, widths: [480, 800, 1200, 1600], alt: "Speedboat carving a wide wake across turquoise lake water" },
   lakeBoats: { file: 'lakeBoats', group: 'scene', w: 1600, h: 1066, widths: [480, 800, 1200, 1600], alt: "Boats scattered across a desert lake below red rock buttes" },
   sunsetRide: { file: 'sunsetRide', group: 'scene', w: 1600, h: 1066, widths: [480, 800, 1200, 1600], alt: "Small boat silhouetted on the lake at sunset" },
