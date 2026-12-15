@@ -73,7 +73,7 @@ export function header(current = '') {
 
 export function footer() {
   const m = site.map;
-  const src = `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${m.query}`)}&z=${m.zoom}&output=embed`;
+  const src = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1663352.9449487706!2d-114.96393467240522!3d35.48606970499365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x98fa8146c849753%3A0xd1f792c82413dfc2!2sLake%20Havasu%20City%20Epoxy%20Flooring!5e0!3m2!1sen!2sus!4v1797307134387!5m2!1sen!2sus';
   return `<footer class="foot">
   <svg class="foot__wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 0 480 60 720 30 S1200 0 1440 30 V60 H0Z"/></svg>
   <div class="wrap foot__grid">
@@ -85,7 +85,7 @@ export function footer() {
     </div>
     <nav aria-label="Footer services"><p class="foot__h">Coatings</p><ul>${services.map((s) => `<li><a href="/${s.slug}/">${esc(s.name)}</a></li>`).join('')}</ul></nav>
     <nav aria-label="Footer company"><p class="foot__h">Company</p><ul><li><a href="/about-us/">About us</a></li><li><a href="/service-areas/">Service areas</a></li><li><a href="/contact-us/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></nav>
-    <div class="foot__map"><p class="foot__h">Lake Havasu City, AZ</p><div class="foot__frame"><iframe title="Map of Lake Havasu City, Arizona" src="${src}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
+    <div class="foot__map"><p class="foot__h">Lake Havasu City, AZ</p><div class="foot__frame"><iframe title="Map of Lake Havasu City, Arizona" src="${src}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
   </div>
   <div class="wrap foot__base"><p>© <span data-year>2026</span> ${esc(site.name)}. All rights reserved.</p></div>
 </footer>
